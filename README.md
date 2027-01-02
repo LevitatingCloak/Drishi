@@ -48,7 +48,7 @@ Now look: the model is giving 100× higher throughput, and an SSD has 20× slowe
 
 Short answer: yes. Long answer: look at the chart.
 
-[docs/v0.9/stage1_v09_vs_v08_vs_dense.svg]
+![Chart](./docs/v0.9/stage1_v09_vs_v08_vs_dense.svg)
 
 Everything here was trained on free Kaggle 2× T4 GPUs (74,743 consecutive steps with 0 overflow skips and 0 dead micro-blocks out of 12,288). On the same 750M-token Stage-1 dataset:
 
