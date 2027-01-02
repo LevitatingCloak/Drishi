@@ -73,7 +73,7 @@ Quick reminder: **Drishi is the architecture.** The models below are reference c
 No PyTorch, no llama.cpp, no heavy frameworks needed for inference. Just run this one-liner (works on Android Termux, Linux, and macOS):
 
 ```bash
-curl -fsSL [https://raw.githubusercontent.com/LevitatingCloak/Drishi/main/setup.sh](https://raw.githubusercontent.com/LevitatingCloak/Drishi/main/setup.sh) | bash
+curl -fsSL https://raw.githubusercontent.com/LevitatingCloak/Drishi/main/setup.sh | bash
 ```
 
 It clones the repo, compiles the C++20 runtime, grabs a checkpoint from Hugging Face, and drops you straight into chat.
